@@ -1,0 +1,17 @@
+Lazy HTML List Injector Manual
+
+The Lazy HTML List Injector is a Python script designed to streamline the process of inserting a list
+(ordered or unordered) into an existing HTML file using a custom placeholder. The tool creates a
+temporary list file, lets the user input list items, and cleanly injects them into the desired section of the
+HTML
+
+Usage: 
+python3 script.py path/to/file.html [-p "placeholder"] [-o] 
+
+Arguments:
+html_path: Path to the HTML file (required) 
+-p, --placeholder: Placeholder in the HTML file to be replaced (default: <!--INSERT_LIST_HERE -->) 
+-o, --ordered: Use ordered list (<ol>) instead of unordered (<ul>) 
+
+If no placeholder is found in the file, the script will prompt the user to manually insert it and retry.
+
